@@ -1,0 +1,8 @@
+
+Requirements
+ · TXT
+# Python packages for make_figures.py and workspace_capability_map.py
+# (the Lua scripts run inside CoppeliaSim 4.1 and need no Python packages)
+numpy>=1.20
+matplotlib>=3.5
+ 
